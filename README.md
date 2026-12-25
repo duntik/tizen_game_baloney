@@ -85,6 +85,8 @@ pictures in `docs/`. More in `brekhnya/NOTES.md`.
 
 Code: MIT — see [LICENSE](LICENSE). The QR code library keeps its own MIT licence, listed above.
 
+Found a problem? [Open an issue](https://github.com/duntik/tizen_game_baloney/issues/new/choose) — please include your TV model and app version.
+
 ---
 
 ## Русский
@@ -157,3 +159,5 @@ Party Hub (`party/server.py`) на компьютере в домашней се
 ### Лицензия
 
 Код — MIT, см. [LICENSE](LICENSE). У библиотеки QR-кодов своя лицензия MIT, она указана выше.
+
+Нашли проблему? [Откройте issue](https://github.com/duntik/tizen_game_baloney/issues/new/choose) — укажите, пожалуйста, модель телевизора и версию приложения.
