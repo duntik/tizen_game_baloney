@@ -51,6 +51,10 @@ be on the same Wi-Fi as the TV. Nothing to install: the phone page comes from th
 without internet. Late joiners come in with the next question; a phone that locks or reloads gets its screen back.
 A ninth player can watch but not play.
 
+**The TV's buttons on the phones:** «Next question» after the scores, «Start game» in the lobby (once three players are in) and «Play again» / «Menu» on the final page; the TV shows «From phones: 1 of 2» by the button. A majority of the players (half, rounded up) decides, the TV shows how many have pressed, and the remote works as before.
+
+**The TV stays awake while you play (`.tpk`):** each answer or button press on a phone, a new player joining or a key on the remote keeps the TV's screensaver away for the next 10 minutes, and a tap on a phone also closes a screensaver that is already on. When nobody has done anything for 10 minutes, the TV's own screensaver comes as usual about 2 minutes later, so an OLED screen is protected when everyone has left. Just having the game open or phones connected does not keep the TV on.
+
 ## Languages
 
 English and Russian, each with its own questions (294 in English, 316 in Russian), written separately rather than
@@ -84,6 +88,10 @@ pictures in `docs/`. More in `brekhnya/NOTES.md`.
 ## License
 
 Code: MIT — see [LICENSE](../LICENSE). The QR code library keeps its own MIT licence, listed above.
+
+Tested on a Samsung QE65S99HATXXU (Tizen 10). Needs Tizen 7.0 or newer.
+
+Found a problem? [Open an issue](https://github.com/duntik/tizen_game_baloney/issues/new/choose) — please include your TV model and app version.
 
 ---
 
@@ -131,6 +139,10 @@ Party Hub (`party/server.py`) на компьютере в домашней се
 телевизора, интернет не нужен. Опоздавшие вступают со следующего вопроса; если телефон заснул или страницу
 перезагрузили, экран вернётся. Девятый игрок может только смотреть.
 
+**Кнопки телевизора на телефонах:** «Следующий вопрос» после счёта, «Начать игру» в лобби (когда игроков трое) и «Ещё партия» / «В меню» в конце; телевизор пишет у кнопки, сколько телефонов уже нажали. Решает большинство игроков (половина, с округлением вверх), телевизор показывает, сколько уже нажали, а пульт работает как раньше.
+
+**Телевизор не засыпает, пока вы играете (`.tpk`):** каждый ответ или нажатие кнопки на телефоне, новый игрок или кнопка пульта не дают включиться заставке телевизора следующие 10 минут, а нажатие на телефоне убирает заставку, если она уже появилась. Если 10 минут никто ничего не делает, заставка телевизора включается как обычно, примерно через 2 минуты, — так OLED-экран защищён, когда все разошлись. Просто открытая игра или подключённые телефоны телевизор не держат.
+
 ### Языки
 
 Английский и русский, у каждого свои вопросы (316 по-русски, 294 по-английски), написанные отдельно, а не
@@ -157,3 +169,7 @@ Party Hub (`party/server.py`) на компьютере в домашней се
 ### Лицензия
 
 Код — MIT, см. [LICENSE](../LICENSE). У библиотеки QR-кодов своя лицензия MIT, она указана выше.
+
+Проверено на Samsung QE65S99HATXXU (Tizen 10). Нужен Tizen 7.0 или новее.
+
+Нашли проблему? [Откройте issue](https://github.com/duntik/tizen_game_baloney/issues/new/choose) — укажите, пожалуйста, модель телевизора и версию приложения.
